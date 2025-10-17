@@ -1,0 +1,95 @@
+body {
+  background: #ecf0f1;
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 20px;
+}
+
+.contenedor {
+  display: flex;
+  gap: 20px;
+  width: 90%;
+  max-width: 1000px;
+}
+
+
+.columna {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-height: 400px;
+  border-radius: 10px;
+  padding: 15px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  color: #2d3436;
+}
+
+.columna h2 {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.columna.pendiente {
+  background: #ffeaa7; 
+}
+
+.columna.progreso {
+  background: #74b9ff; 
+}
+
+.columna.terminado {
+  background: #55efc4; 
+}
+
+
+.tareas {
+  flex: 1;
+  overflow-y: auto;
+}
+
+.tarea {
+  background: #fff;
+  border-top: 3px solid #003e4d;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 5px;
+  cursor: grab;
+}
+
+
+.agregar {
+  margin-top: auto;
+  display: flex;
+  gap: 10px;
+  padding-top: 10px;
+  border-top: 1px solid #ccc;
+}
+
+#nuevaTarea {
+  flex: 1;
+  padding: 8px;
+  border-radius: 3px;
+  border: 1px solid #ccc;
+}
+
+#btnAgregar {
+  max-width: 100px;
+  padding: 8px;
+  border-radius: 3px;
+  background: #f9f9f9;
+  border: 1px solid #bbb;
+  cursor: pointer;
+}
+
+#btnAgregar:hover {
+  background: #e0e0e0;
+}
+
+.eliminar{
+  background-color:  #fff;
+  border-color: rgb(244, 48, 48);
+ margin: 0px 10px;
+ cursor: pointer;
+}
